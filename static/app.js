@@ -1,5 +1,5 @@
 async function loadCatalog() {
-  const res = await fetch('/catalog.json');
+  const res = await fetch('/catalog.json', { cache: 'no-cache' });
   const data = await res.json();
   renderCatalog(data);
   preloadImages(data);
@@ -22,7 +22,8 @@ function preloadImages(data) {
 function getImagePath(designId, styleShort, colorId, suffix) {
   const base = `${designId}_${styleShort}_${colorId}`;
   const filename = suffix ? `${base}_${suffix}.jpg` : `${base}.jpg`;
-  return `/static/images/${designId}/${filename}`;
+  // ?v=2 bypasses copies cached before the server sent no-cache
+  return `/static/images/${designId}/${filename}?v=2`;
 }
 
 function renderCatalog(data) {

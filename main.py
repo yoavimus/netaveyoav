@@ -5,6 +5,14 @@ import uvicorn
 
 app = FastAPI()
 
+
+@app.middleware("http")
+async def revalidate_every_load(request, call_next):
+    response = await call_next(request)
+    response.headers["Cache-Control"] = "no-cache"
+    return response
+
+
 app.mount("/static", StaticFiles(directory="static"), name="static")
 
 
