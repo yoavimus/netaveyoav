@@ -40,7 +40,8 @@ function renderCatalog(data) {
     // State
     let selectedStyle = design.styles[0].id;
     let selectedColor = getColorIds(design.styles[0].colors)[0];
-    let selectedSize = data.sizes[0];
+    const sizes = design.sizes || data.sizes;
+    let selectedSize = sizes[0];
     let imageIndex = 0;
     let rotationTimer = null;
 
@@ -209,7 +210,7 @@ function renderCatalog(data) {
     // Size selector
     const sizeWrap = document.createElement('div');
     sizeWrap.className = 'flex flex-wrap gap-2';
-    data.sizes.forEach(size => {
+    sizes.forEach(size => {
       const btn = document.createElement('button');
       btn.className = 'style-btn' + (size === selectedSize ? ' selected' : '');
       btn.textContent = size;

@@ -3,7 +3,7 @@
 ## Project
 
 Static shirt catalog web app for the NetaVeYoav design brand.
-- 2 designs, long sleeve only, in black and gray
+- 5 designs, long sleeve only (adult or kids), in black and gray
 - Browse only (no cart/checkout)
 - Hosted on Railway
 
@@ -15,11 +15,12 @@ Static shirt catalog web app for the NetaVeYoav design brand.
 
 ## Image Convention
 
-Images go in: `static/images/<design_id>/<style_id>_<color_id>.jpg`
+Images go in: `static/images/<design_id>/<design_id>_<style_short>_<color_id>[_<view>].jpg` (max 1600px, q80; full-res originals in `image_originals_backup/`)
 
-Example: `static/images/design1/hoodie_black.jpg`
+Example: `static/images/tapuz_sini/tapuz_sini_ls_black_front.jpg`
 
-Style IDs: `long_sleeve`
+Style IDs (short): `long_sleeve` (`ls`), `kids_long_sleeve` (`kls`)
+A design can set its own `sizes`; otherwise the top-level list applies.
 Color IDs: `black`, `gray`
 
 When an image is missing, the UI shows a placeholder with the expected filename.

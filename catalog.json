@@ -2,7 +2,8 @@
   "brand": "NetaVeYoav",
   "sizes": ["S", "M", "L", "XL", "XXL"],
   "styles": [
-    { "id": "long_sleeve", "label": "Long Sleeve", "short": "ls" }
+    { "id": "long_sleeve", "label": "Long Sleeve", "short": "ls" },
+    { "id": "kids_long_sleeve", "label": "Kids Long Sleeve", "short": "kls" }
   ],
   "colors": [
     { "id": "black", "label": "Black", "hex": "#1a1a1a" },
@@ -25,6 +26,35 @@
       "name_he": "אהבה נכזבת",
       "styles": [
         { "id": "long_sleeve", "colors": ["black", "gray"], "images": ["front", "side"] }
+      ]
+    },
+    {
+      "id": "beein_hatipot",
+      "num": 6,
+      "name": "Beein Hatipot",
+      "name_he": "בעין הטיפות",
+      "styles": [
+        { "id": "long_sleeve", "colors": ["black"] }
+      ]
+    },
+    {
+      "id": "gan_gurim",
+      "num": 7,
+      "name": "Gan Gurim",
+      "name_he": "גן גורים",
+      "sizes": ["6-8"],
+      "styles": [
+        { "id": "kids_long_sleeve", "colors": ["gray"] }
+      ]
+    },
+    {
+      "id": "tapuhim_ella",
+      "num": 8,
+      "name": "Tapuhim Ella",
+      "name_he": "תפוחים אלה",
+      "sizes": ["6-8"],
+      "styles": [
+        { "id": "kids_long_sleeve", "colors": ["gray"] }
       ]
     }
   ]
