@@ -3,7 +3,7 @@
 ## Project
 
 Static shirt catalog web app for the NetaVeYoav design brand.
-- ~5 designs, each with style + color variants
+- 2 designs, long sleeve only, in black and gray
 - Browse only (no cart/checkout)
 - Hosted on Railway
 
@@ -19,8 +19,8 @@ Images go in: `static/images/<design_id>/<style_id>_<color_id>.jpg`
 
 Example: `static/images/design1/hoodie_black.jpg`
 
-Style IDs: `unisex_tshirt`, `long_sleeve`, `womens_tshirt`, `hoodie`
-Color IDs: `black`, `offwhite`, `navy`, `white`, `gray`
+Style IDs: `long_sleeve`
+Color IDs: `black`, `gray`
 
 When an image is missing, the UI shows a placeholder with the expected filename.
 

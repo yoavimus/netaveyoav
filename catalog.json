@@ -2,17 +2,10 @@
   "brand": "NetaVeYoav",
   "sizes": ["S", "M", "L", "XL", "XXL"],
   "styles": [
-    { "id": "unisex_tshirt", "label": "Unisex T-Shirt", "short": "ut" },
-    { "id": "long_sleeve", "label": "Long Sleeve", "short": "ls" },
-    { "id": "womens_tshirt", "label": "Women's T-Shirt, V neck", "short": "wt" },
-    { "id": "oversize", "label": "Oversized T-Shirt", "short": "os" }
+    { "id": "long_sleeve", "label": "Long Sleeve", "short": "ls" }
   ],
   "colors": [
     { "id": "black", "label": "Black", "hex": "#1a1a1a" },
-	{ "id": "white", "label": "White", "hex": "#ffffff" },
-    { "id": "offwhite", "label": "Off-White", "hex": "#f5f0e8" },
-    { "id": "navy", "label": "Navy", "hex": "#1e2d5a" },
-    { "id": "maroon", "label": "Maroon", "hex": "#800000" },
     { "id": "gray", "label": "Gray", "hex": "#9ca3af" }
   ],
   "designs": [
@@ -23,39 +16,6 @@
       "name_he": "תפוז סיני (הדפס גב)",
       "styles": [
         { "id": "long_sleeve", "colors": ["black", "gray"], "images": ["front", "back"] }
-      ]
-    },
-    {
-      "id": "asur_liktof",
-      "num": 2,
-      "name": "Asur Liktof",
-      "name_he": "אסור לקטוף",
-      "styles": [
-        { "id": "unisex_tshirt", "colors": ["black", "offwhite"] },
-        { "id": "womens_tshirt", "colors": ["black", "gray"] },
-        { "id": "long_sleeve", "colors": ["black", "gray"] }
-      ]
-    },
-    {
-      "id": "mutar_livkot",
-      "num": 3,
-      "name": "Mutar Livkot",
-      "name_he": "מותר לבכות",
-      "styles": [
-        { "id": "unisex_tshirt", "colors": ["black", "offwhite", "maroon"] },
-        { "id": "womens_tshirt", "colors": ["black", "gray"] },
-        { "id": "long_sleeve", "colors": ["black", "gray"] }
-      ]
-    },
-    {
-      "id": "ain_hatov",
-      "num": 4,
-      "name": "Ain HaTov",
-      "name_he": "עין הטוב",
-      "styles": [
-        { "id": "unisex_tshirt", "colors": ["black", "offwhite"] },
-        { "id": "womens_tshirt", "colors": ["black", "gray"] },
-        { "id": "long_sleeve", "colors": ["black", "gray"] }
       ]
     },
     {
