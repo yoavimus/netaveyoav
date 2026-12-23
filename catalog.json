@@ -42,6 +42,7 @@
       "num": 7,
       "name": "Gan Gurim",
       "name_he": "גן גורים",
+      "kids": true,
       "sizes": ["6-8"],
       "styles": [
         { "id": "kids_long_sleeve", "colors": ["gray"] }
@@ -52,6 +53,7 @@
       "num": 8,
       "name": "Hatapuhim Shel Ella",
       "name_he": "התפוחים של אלה",
+      "kids": true,
       "sizes": ["6-8"],
       "styles": [
         { "id": "kids_long_sleeve", "colors": ["gray"] }

@@ -149,6 +149,12 @@ function renderCatalog(data) {
     name.className = 'font-semibold text-base';
     name.dir = 'rtl';
     name.textContent = design.name_he || design.name;
+    if (design.kids) {
+      const tag = document.createElement('span');
+      tag.className = 'mr-2 px-2 py-0.5 rounded-full bg-amber-100 text-amber-800 text-xs font-medium';
+      tag.textContent = 'ילדים';
+      name.append(' ', tag);
+    }
     info.appendChild(name);
 
     // Style selector
