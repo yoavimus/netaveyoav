@@ -31,8 +31,8 @@
     {
       "id": "beein_hatipot",
       "num": 6,
-      "name": "Beein Hatipot",
-      "name_he": "בעין הטיפות",
+      "name": "Yom Gashum",
+      "name_he": "יום גשום",
       "styles": [
         { "id": "long_sleeve", "colors": ["black"] }
       ]
@@ -50,8 +50,8 @@
     {
       "id": "tapuhim_ella",
       "num": 8,
-      "name": "Tapuhim Ella",
-      "name_he": "תפוחים אלה",
+      "name": "Hatapuhim Shel Ella",
+      "name_he": "התפוחים של אלה",
       "sizes": ["6-8"],
       "styles": [
         { "id": "kids_long_sleeve", "colors": ["gray"] }
