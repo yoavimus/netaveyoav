@@ -9,14 +9,18 @@ function preloadImages(data) {
   const shortMap = Object.fromEntries(data.styles.map(s => [s.id, s.short]));
   data.designs.forEach(design => {
     design.styles.forEach(style => {
-      const suffixes = style.images || [null];
       style.colors.forEach(color => {
-        suffixes.forEach(suffix => {
+        imagesFor(style, color).forEach(suffix => {
           new Image().src = getImagePath(design.id, shortMap[style.id], color, suffix);
         });
       });
     });
   });
+}
+
+// Suffixes like ["front","back"], or [null] for a single image; a color can override its style's list
+function imagesFor(style, colorId) {
+  return style.color_images?.[colorId] || style.images || [null];
 }
 
 function getImagePath(designId, styleShort, colorId, suffix) {
@@ -54,11 +58,8 @@ function renderCatalog(data) {
       return design.styles.find(s => s.id === styleId)?.colors || [];
     }
 
-    // Returns array of suffixes, e.g. ["front","back"] or [null] for single image
     function currentImages() {
-      const styleObj = design.styles.find(s => s.id === selectedStyle);
-      if (!styleObj?.images) return [null];
-      return styleObj.images;
+      return imagesFor(design.styles.find(s => s.id === selectedStyle), selectedColor);
     }
 
     function buildImageEl() {

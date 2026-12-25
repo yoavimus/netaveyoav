@@ -16,7 +16,7 @@
       "name": "Tapuz Sini (Backside)",
       "name_he": "תפוז סיני (הדפס גב)",
       "styles": [
-        { "id": "long_sleeve", "colors": ["black", "gray"], "images": ["back", "front"] }
+        { "id": "long_sleeve", "colors": ["black", "gray"], "images": ["back", "front"], "color_images": { "black": ["back", "real", "front"] } }
       ]
     },
     {

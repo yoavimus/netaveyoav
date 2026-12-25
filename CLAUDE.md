@@ -21,6 +21,7 @@ Example: `static/images/tapuz_sini/tapuz_sini_ls_black_front.jpg`
 
 Style IDs (short): `long_sleeve` (`ls`), `kids_long_sleeve` (`kls`)
 A design can set its own `sizes`; otherwise the top-level list applies.
+A style's `images` lists its views; `color_images` overrides that list for one color.
 Color IDs: `black`, `gray`
 
 When an image is missing, the UI shows a placeholder with the expected filename.
