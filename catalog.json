@@ -34,7 +34,7 @@
       "name": "Yom Gashum",
       "name_he": "יום גשום",
       "styles": [
-        { "id": "long_sleeve", "colors": ["black"] }
+        { "id": "long_sleeve", "colors": ["black", "gray"] }
       ]
     },
     {
