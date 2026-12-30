@@ -4,7 +4,7 @@
 
 Static shirt catalog web app for the NetaVeYoav design brand.
 - 5 designs, long sleeve only (adult or kids), in black and gray
-- Browse only (no cart/checkout)
+- Browse only (no cart/checkout); presale orders go through the PayBox group link in `index.html`
 - Hosted on Railway
 
 ## Stack
