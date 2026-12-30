@@ -159,6 +159,16 @@ function renderCatalog(data) {
     }
     info.appendChild(name);
 
+    // Price
+    const price = document.createElement('p');
+    price.dir = 'rtl';
+    function updatePrice() {
+      const style = data.styles.find(s => s.id === selectedStyle);
+      price.innerHTML = `<strong class="text-lg">₪${style.price}</strong> <s class="text-sm text-stone-500">₪${style.full_price}</s>`;
+    }
+    updatePrice();
+    info.appendChild(price);
+
     // Style selector
     const styleWrap = document.createElement('div');
     styleWrap.className = 'flex flex-wrap gap-2';
@@ -175,6 +185,7 @@ function renderCatalog(data) {
         if (!available.includes(selectedColor)) {
           selectedColor = available[0];
         }
+        updatePrice();
         buildColorSwatches();
         onSelectionChange();
       });

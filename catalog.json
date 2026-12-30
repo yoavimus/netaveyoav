@@ -2,8 +2,8 @@
   "brand": "NetaVeYoav",
   "sizes": ["S", "M", "L", "XL", "XXL"],
   "styles": [
-    { "id": "long_sleeve", "label": "Long Sleeve", "short": "ls" },
-    { "id": "kids_long_sleeve", "label": "Kids Long Sleeve", "short": "kls" }
+    { "id": "long_sleeve", "label": "Long Sleeve", "short": "ls", "price": 119, "full_price": 149 },
+    { "id": "kids_long_sleeve", "label": "Kids Long Sleeve", "short": "kls", "price": 75, "full_price": 85 }
   ],
   "colors": [
     { "id": "black", "label": "Black", "hex": "#1a1a1a" },

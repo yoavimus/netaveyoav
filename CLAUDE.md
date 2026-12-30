@@ -20,6 +20,7 @@ Images go in: `static/images/<design_id>/<design_id>_<style_short>_<color_id>[_<
 Example: `static/images/tapuz_sini/tapuz_sini_ls_black_front.jpg`
 
 Style IDs (short): `long_sleeve` (`ls`), `kids_long_sleeve` (`kls`)
+Prices (ILS) are per style in `catalog.json`: `price` is the sale price, `full_price` is shown struck through.
 A design can set its own `sizes`; otherwise the top-level list applies.
 A style's `images` lists its views; `color_images` overrides that list for one color.
 Color IDs: `black`, `gray`
